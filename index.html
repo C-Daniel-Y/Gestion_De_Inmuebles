@@ -24,8 +24,8 @@
       </nav>
 
       <div class="header-actions">
-        <a class="text-link" href="#acceso">Iniciar sesión <span aria-hidden="true">↗</span></a>
-        <a class="button button-small" href="#contacto">Solicitar acceso</a>
+        <a class="text-link" href="{% url 'login' %}">Iniciar sesión</a>
+        <a class="button button-small" href="{% url 'panel' %}">Abrir panel</a>
         <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
           <span></span><span></span>
         </button>
@@ -39,7 +39,7 @@
           <h1>Todo tu negocio inmobiliario, <em>bajo control.</em></h1>
           <p class="hero-text">Centraliza propiedades, visitas y operaciones en una plataforma diseñada para que tu equipo avance con claridad.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#acceso">Entrar a la plataforma <span aria-hidden="true">→</span></a>
+            <a class="button button-primary" href="{% url 'panel' %}">Entrar a la plataforma <span aria-hidden="true">→</span></a>
             <a class="button button-quiet" href="#funcionalidades">Conocer más <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-proof">
@@ -92,7 +92,7 @@
 
       <section class="access-section" id="acceso">
         <div><span class="eyebrow"><span class="eyebrow-dot"></span> Acceso seguro</span><h2>Una operación más simple empieza aquí.</h2></div>
-        <div class="access-card"><div class="access-icon">↗</div><div><b>¿Ya tienes una cuenta?</b><p>Ingresa a tu espacio de trabajo y continúa donde lo dejaste.</p></div><a class="button button-dark" href="#contacto">Iniciar sesión <span>→</span></a></div>
+        <div class="access-card"><div class="access-icon">↗</div><div><b>¿Ya tienes una cuenta?</b><p>Ingresa a tu espacio de trabajo y continúa donde lo dejaste.</p></div><a class="button button-dark" href="{% url 'panel' %}">Entrar <span>→</span></a></div>
       </section>
     </main>
 

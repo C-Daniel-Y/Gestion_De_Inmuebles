@@ -1,0 +1,6 @@
+{% extends "gestion/base.html" %}
+{% block contenido %}
+<div class="login-layout"><div><span class="eyebrow">BIENVENIDO DE NUEVO</span><h1>Tu trabajo,<br><em>en un solo lugar.</em></h1><p class="subtitle">Accede al panel para gestionar tus inmuebles y registros.</p></div>
+<div class="form-card login-card"><h2>Iniciar sesión</h2><p class="subtitle">Ingresa tus datos para continuar.</p><form method="post">{% csrf_token %}{{ form.as_p }}
+<input type="hidden" name="next" value="{{ next }}"><button>Entrar al panel →</button></form></div></div>
+{% endblock %}

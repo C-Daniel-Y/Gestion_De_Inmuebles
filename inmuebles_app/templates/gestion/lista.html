@@ -1,0 +1,11 @@
+{% extends "gestion/base.html" %}
+{% block contenido %}
+<div class="page-heading"><div><span class="eyebrow">GESTIÓN DE REGISTROS</span><h1>{{ titulo }}<span class="accent">.</span></h1><p class="subtitle">Consulta y administra la información de esta sección.</p></div><a class="accion" href="{% url crear %}">＋ Crear registro</a></div>
+<div class="table-card"><div class="table-scroll"><table><thead><tr><th>ID</th><th>Registro</th><th>Acciones</th></tr></thead><tbody>
+{% for registro in object_list %}<tr><td>{{ registro.pk }}</td><td><a href="{% url detalle registro.pk %}">{{ registro }}</a></td>
+<td><a href="{% url editar registro.pk %}">Editar</a> · <a href="{% url eliminar registro.pk %}">Eliminar</a></td></tr>
+{% empty %}<tr><td colspan="3" class="empty">Aún no hay registros. Crea el primero para comenzar.</td></tr>{% endfor %}</tbody></table></div>
+{% if is_paginated %}<nav>{% if page_obj.has_previous %}<a href="?page={{ page_obj.previous_page_number }}">Anterior</a>{% endif %}
+Página {{ page_obj.number }} de {{ paginator.num_pages }}
+{% if page_obj.has_next %}<a href="?page={{ page_obj.next_page_number }}">Siguiente</a>{% endif %}</nav>{% endif %}</div>
+{% endblock %}

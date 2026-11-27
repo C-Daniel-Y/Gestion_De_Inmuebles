@@ -1,0 +1,11 @@
+{% load static %}<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titulo %}{{ titulo|default:"Panel de gestión" }}{% endblock %} · Gestión de Inmuebles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'gestion.css' %}"></head>
+<body><header><nav><a class="brand" href="{% url 'home' %}"><span class="brand-icon" aria-hidden="true">⌂</span><span>Gestión <small>de Inmuebles</small></span></a>
+{% if user.is_authenticated %}<a href="{% url 'panel' %}">Panel</a>
+<form method="post" action="{% url 'logout' %}">{% csrf_token %}<button>Salir</button></form>{% endif %}</nav></header>
+<main>{% if es_listado %}<a class="back-link" href="{% url 'panel' %}">← Volver al panel</a>{% elif lista %}<a class="back-link" href="{% url lista %}">← Volver a {{ titulo|lower }}</a>{% else %}<a class="back-link" href="{% url 'home' %}">← Volver al inicio</a>{% endif %}
+{% block contenido %}{% endblock %}</main><footer><span>Gestión de Inmuebles</span><span>Tu espacio de trabajo</span></footer></body></html>

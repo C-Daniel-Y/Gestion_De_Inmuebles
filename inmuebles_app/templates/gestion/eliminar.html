@@ -1,0 +1,6 @@
+{% extends "gestion/base.html" %}
+{% block contenido %}
+<div class="confirm-card"><div class="warning-icon">!</div><span class="eyebrow">ELIMINAR REGISTRO</span><h1>¿Estás seguro?</h1><p>¿Eliminar «{{ object }}» (ID {{ object.pk }})?</p>
+<p>Los registros que dependan de este también pueden eliminarse.</p><form method="post">{% csrf_token %}
+<button class="peligro">Confirmar eliminación</button> <a class="secondary" href="{% url detalle object.pk %}">Cancelar</a></form></div>
+{% endblock %}

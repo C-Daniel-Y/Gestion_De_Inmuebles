@@ -57,11 +57,11 @@ if DB_ENGINE == 'mysql':
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.mysql',
-            'NAME': config('NAME', default='gestion_inmuebles'),
-            'HOST': config('HOST', default='localhost'),
-            'PORT': config('PORT', default='3306'),
-            'USER': config('USER', default='usr_inmuebles'),
-            'PASSWORD': config('PASSWORD', default='Inmuebles2026!'),
+            'NAME': config('DB_NAME'),
+            'HOST': config('DB_HOST'),
+            'PORT': config('DB_PORT'),
+            'USER': config('DB_USER'),
+            'PASSWORD': config('DB_PASSWORD'),
         }
     }
 else:
@@ -85,5 +85,7 @@ USE_I18N = True
 USE_TZ = False
 
 STATIC_URL = 'static/'
-STATICFILES_DIRS = [BASE_DIR]
+LOGIN_URL = 'login'
+LOGIN_REDIRECT_URL = 'panel'
+LOGOUT_REDIRECT_URL = 'home'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'

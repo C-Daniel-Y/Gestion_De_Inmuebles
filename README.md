@@ -4,6 +4,26 @@ Aplicación web y API REST para centralizar la gestión de propiedades inmobilia
 
 ---
 
+## Evaluación 3 · Panel de gestión
+
+Abre `/` para ver la bienvenida y usa **Entrar a la plataforma**. El panel en
+`/gestion/` requiere una cuenta activa de Django. Tras aplicar las migraciones,
+puedes crear una cuenta local con `python manage.py createsuperuser`.
+Cuando el archivo `.env` selecciona MySQL, inicia primero el servicio MySQL de Wamp.
+
+Cada una de las 18 entidades ofrece listado, detalle, alta, edición y confirmación
+de eliminación. Por ejemplo, en **Características** crea «Terraza», abre su detalle,
+cambia el nombre y comprueba el resultado. Al eliminar, puedes cancelar y volver al
+detalle o confirmar mediante POST y volver al listado.
+
+Los formularios y sus campos editables están en `inmuebles_app/forms.py`.
+Las vistas genéricas están en `web_views.py` y las rutas en `web_urls.py`, ambos
+dentro de la misma aplicación. La API REST sigue disponible en `/inmuebles_app/`.
+
+Para el PDF de evidencias, captura la bienvenida, el panel y el recorrido anterior.
+Incluye en cada captura la URL del navegador y el terminal de Django con el método,
+la ruta y el código HTTP. Guarda el PDF junto a este README.
+
 ## Estructura del Proyecto
 
 ```text
@@ -30,8 +50,7 @@ Gestión_De_Inmuebles/
 │   └── crear_bd_usuario.sql      # Crear BD, usuario y permisos en MySQL
 ├── index.html                    # Plantilla de bienvenida
 ├── 404.html                      # Plantilla de error 404
-├── styles.css
-└── app.js
+└── inmuebles_app/static/         # Estilos y JavaScript
 ```
 
 ---
@@ -84,7 +103,7 @@ FLUSH PRIVILEGES;
 
 ### 4. Configurar Variables de Entorno
 
-El archivo `.env` está en la raíz del proyecto y contiene la clave de Django y los parámetros de conexión. La versión de entrega usa `DB_ENGINE=sqlite3`. Para cambiar a MySQL, establecer `DB_ENGINE=mysql` y usar en `.env` el nombre de base de datos, host, puerto, usuario y contraseña creados por el script SQL. Las credenciales incluidas son temporales para evaluación; no reutilizarlas fuera de este proyecto.
+El archivo `.env` está en la raíz del proyecto y contiene `SECRET_KEY`, `DEBUG` y la selección `DB_ENGINE`. Para MySQL, usa `DB_ENGINE=mysql` y configura `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST` y `DB_PORT` según el script SQL y tu instalación. También puedes seleccionar `DB_ENGINE=sqlite3` para usar la base de datos local SQLite. Las credenciales incluidas son temporales para evaluación; no reutilizarlas fuera de este proyecto.
 
 ### 5. Aplicar Migraciones
 

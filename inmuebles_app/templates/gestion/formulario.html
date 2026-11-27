@@ -1,0 +1,6 @@
+{% extends "gestion/base.html" %}
+{% block contenido %}
+<span class="eyebrow">{{ titulo|upper }}</span><h1>{% if object %}Editar registro{% else %}Crear registro{% endif %}<span class="accent">.</span></h1>
+<p class="subtitle">Completa la información para guardar los cambios.</p>
+<div class="form-card"><form method="post">{% csrf_token %}{{ form.as_p }}<div class="form-actions"><button>Guardar registro</button> <a class="secondary" href="{% url lista %}">Cancelar</a></div></form></div>
+{% endblock %}

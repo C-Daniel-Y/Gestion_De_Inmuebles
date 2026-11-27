@@ -1,0 +1,6 @@
+{% extends "gestion/base.html" %}
+{% block contenido %}
+<span class="eyebrow">DETALLE DEL REGISTRO</span><h1>{{ object }}<span class="accent">.</span></h1><p class="subtitle">Información registrada en {{ titulo|lower }}.</p>
+<div class="detail-card"><dl>{% for etiqueta, valor in campos %}<div class="detail-row"><dt>{{ etiqueta|capfirst }}</dt><dd>{{ valor|default_if_none:"—" }}</dd></div>{% endfor %}</dl></div>
+<div class="form-actions"><a class="accion" href="{% url editar object.pk %}">Editar registro</a> <a class="secondary danger-link" href="{% url eliminar object.pk %}">Eliminar</a></div>
+{% endblock %}

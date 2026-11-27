@@ -37,7 +37,7 @@
   "pk": 4,
   "fields": {
     "tipo": "Local Comercial",
-    "descripcion": "Inmueble destinado a venta directa al p鷅lico o servicios.",
+    "descripcion": "Inmueble destinado a venta directa al p煤blico o servicios.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.395",
     "updated_at": "2026-10-14T12:07:14.395"
@@ -59,7 +59,7 @@
   "pk": 6,
   "fields": {
     "tipo": "Bodega",
-    "descripcion": "Espacio para almacenamiento de bienes y mercader韆s.",
+    "descripcion": "Espacio para almacenamiento de bienes y mercader铆as.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.406",
     "updated_at": "2026-10-14T12:07:14.406"
@@ -81,7 +81,7 @@
   "pk": 1,
   "fields": {
     "operacion": "Venta",
-    "descripcion": "Traspaso de propiedad a cambio de contraprestaci髇 econ髆ica.",
+    "descripcion": "Traspaso de propiedad a cambio de contraprestaci贸n econ贸mica.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.417",
     "updated_at": "2026-10-14T12:07:14.417"
@@ -92,7 +92,7 @@
   "pk": 2,
   "fields": {
     "operacion": "Arriendo",
-    "descripcion": "Cesi髇 temporal del uso y goce del inmueble mediante canon mensual.",
+    "descripcion": "Cesi贸n temporal del uso y goce del inmueble mediante canon mensual.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.422",
     "updated_at": "2026-10-14T12:07:14.422"
@@ -103,7 +103,7 @@
   "pk": 3,
   "fields": {
     "operacion": "Arriendo Temporal",
-    "descripcion": "Arriendo por per韔dos breves o vacacionales.",
+    "descripcion": "Arriendo por per铆odos breves o vacacionales.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.428",
     "updated_at": "2026-10-14T12:07:14.428"
@@ -136,7 +136,7 @@
   "pk": 3,
   "fields": {
     "estado": "Vendido",
-    "descripcion": "Operaci髇 de venta formalizada.",
+    "descripcion": "Operaci贸n de venta formalizada.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.444",
     "updated_at": "2026-10-14T12:07:14.444"
@@ -157,8 +157,8 @@
   "model": "inmuebles_app.estadoinmueble",
   "pk": 5,
   "fields": {
-    "estado": "En Mantenci髇",
-    "descripcion": "Propiedad en mejoras, reparaciones o tr醡ites legales.",
+    "estado": "En Mantenci贸n",
+    "descripcion": "Propiedad en mejoras, reparaciones o tr谩mites legales.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.454",
     "updated_at": "2026-10-14T12:07:14.454"
@@ -191,7 +191,7 @@
   "pk": 3,
   "fields": {
     "nombre": "Bodega",
-    "descripcion": "Espacio adicional para almacenaje en subterr醤eo o patio.",
+    "descripcion": "Espacio adicional para almacenaje en subterr谩neo o patio.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.470",
     "updated_at": "2026-10-14T12:07:14.470"
@@ -202,7 +202,7 @@
   "pk": 4,
   "fields": {
     "nombre": "Quincho",
-    "descripcion": "羠ea techada para asados y reuniones.",
+    "descripcion": "脕rea techada para asados y reuniones.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.475",
     "updated_at": "2026-10-14T12:07:14.475"
@@ -213,7 +213,7 @@
   "pk": 5,
   "fields": {
     "nombre": "Seguridad 24/7",
-    "descripcion": "Conserjer韆 y vigilancia permanente con c醡aras y control de acceso.",
+    "descripcion": "Conserjer铆a y vigilancia permanente con c谩maras y control de acceso.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.481",
     "updated_at": "2026-10-14T12:07:14.481"
@@ -224,7 +224,7 @@
   "pk": 6,
   "fields": {
     "nombre": "Gimnasio",
-    "descripcion": "羠ea de entrenamiento comunitario.",
+    "descripcion": "脕rea de entrenamiento comunitario.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.486",
     "updated_at": "2026-10-14T12:07:14.486"
@@ -234,8 +234,8 @@
   "model": "inmuebles_app.caracteristica",
   "pk": 7,
   "fields": {
-    "nombre": "Calefacci髇 Central",
-    "descripcion": "Sistema central de climatizaci髇 o losa radiante.",
+    "nombre": "Calefacci贸n Central",
+    "descripcion": "Sistema central de climatizaci贸n o losa radiante.",
     "habilitado": true,
     "created_at": "2026-10-14T12:07:14.491",
     "updated_at": "2026-10-14T12:07:14.491"

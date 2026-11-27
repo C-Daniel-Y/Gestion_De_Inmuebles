@@ -1,0 +1,7 @@
+{% extends "gestion/base.html" %}
+{% block contenido %}
+<span class="eyebrow">TU ESPACIO DE TRABAJO</span><h1>Panel de gestión<span class="accent">.</span></h1>
+<p class="subtitle">Selecciona una sección para administrar sus registros.</p>
+<ul class="secciones">{% for recurso, nombre, formulario in secciones %}
+<li><a href="{% url recurso|add:'-lista' %}"><span class="section-icon" aria-hidden="true">⌂</span><span>{{ nombre }}</span><span class="arrow" aria-hidden="true">↗</span></a></li>{% endfor %}</ul>
+{% endblock %}
